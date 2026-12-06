@@ -1,6 +1,6 @@
 #EXTM3U
 # Maghreb V3: tous les liens découverts (NON vérifiés inclus)
-# Dernière génération UTC : 2026-12-05T19:54:13+00:00
+# Dernière génération UTC : 2026-12-06T05:56:03+00:00
 # Algérie / Maroc / Tunisie uniquement. Test HTTP ≠ lecture vidéo garantie.
 #EXTINF:-1 tvg-id="" tvg-logo="https://raw.githubusercontent.com/hemzaberkane/AlgeriaPicons/main/4kids.png" group-title="Algérie",4 KIDS DZ
 http://149.100.19.147:8000/play/a02t
@@ -38,10 +38,14 @@ http://149.100.19.147:8000/play/a02f
 https://bledflix-echorouk-news.b-cdn.net/master.m3u8
 #EXTINF:-1 tvg-id="EchoroukTV.dz" tvg-logo="https://raw.githubusercontent.com/hemzaberkane/AlgeriaPicons/main/echorouk.png" group-title="Algérie",Echorouk  الشروق
 http://149.100.19.147:8000/play/a02g
+#EXTINF:-1 tvg-id="EchoroukTV.dz@SD" tvg-logo="https://i.imgur.com/33rf7KV.png" group-title="Algérie",Echorouk TV (1080p)
+http://edge01.cdn.omxx.net/live/ar/dz/xx/echoruk/index.m3u8
 #EXTINF:-1 tvg-id="EchoroukTV.dz" tvg-logo="https://i.imgur.com/FtrSAqu.png" group-title="Algérie",Echorouk TV (576p) [Not 24/7]
 https://echorouk-live-tv.dzsecurity.net/fullres/EchoroukTV_First/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://raw.githubusercontent.com/hemzaberkane/AlgeriaPicons/main/ElBilad.png" group-title="Algérie",El Bilad البلاد
 http://149.100.19.147:8000/play/a02p
+#EXTINF:-1 tvg-id="ElBiladTV.dz@SD" tvg-logo="https://i.imgur.com/7c1JjCd.png" group-title="Algérie",El Bilad TV (1080p)
+http://edge01.cdn.omxx.net/live/ar/dz/xx/el_bilad/index.m3u8
 #EXTINF:-1 tvg-id="ElBilad.dz" tvg-logo="https://i.imgur.com/khppaWF.png" group-title="Algérie",El Bilad (576p) [Not 24/7]
 https://raw.githubusercontent.com/ipstreet312/freeiptv/master/ressources/dzflix/elbilad.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://raw.githubusercontent.com/hemzaberkane/AlgeriaPicons/main/hayattv.png" group-title="Algérie",El Hayat الحياة
@@ -64,6 +68,8 @@ https://livesstream.work.gd:5443/WebRTCApp/streams/stream.m3u8
 https://stream.castr.com/62c18c3f14d09a0b7e5355a5/live_1b36cfb0ba2411ee9700956e0f7084c8/index.fmp4.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://raw.githubusercontent.com/hemzaberkane/AlgeriaPicons/main/ennahar.png" group-title="Algérie",Ennahar News النهار
 http://149.100.19.147:8000/play/a02r
+#EXTINF:-1 tvg-id="EnnaharTV.dz@SD" tvg-logo="https://i.imgur.com/C0TCA1s.png" group-title="Algérie",Ennahar TV (1080p)
+http://edge01.cdn.omxx.net/live/ar/dz/xx/ennahar_tv_algerie/index.m3u8
 #EXTINF:-1 tvg-id="EnnaharTV.dz" tvg-logo="https://i.imgur.com/C0TCA1s.png" group-title="Algérie",Ennahar TV (576p) [Not 24/7] [Geo-blocked]
 https://ennahar-live.dzsecurity.net/fullres/EnnaharTV_First/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://media.elcinema.com/tvguide/1193_1.png" group-title="Algérie",النهار الأولى
