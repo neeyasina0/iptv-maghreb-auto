@@ -1,9 +1,11 @@
 #EXTM3U
 # Maghreb V3: tous les liens découverts (NON vérifiés inclus)
-# Dernière génération UTC : 2026-12-12T21:37:28+00:00
+# Dernière génération UTC : 2026-12-13T11:49:03+00:00
 # Algérie / Maroc / Tunisie uniquement. Test HTTP ≠ lecture vidéo garantie.
 #EXTINF:-1 tvg-id="" tvg-logo="https://raw.githubusercontent.com/hemzaberkane/AlgeriaPicons/main/4kids.png" group-title="Algérie",4 KIDS DZ
 http://149.100.19.147:8000/play/a02t
+#EXTINF:-1 tvg-id="4KidsTV.dz@SD" tvg-logo="https://i.imgur.com/507piHp.png" group-title="Algérie",4Kids TV (1080p)
+http://edge01.cdn.omxx.net/live/ar/dz/xx/algerian_4kids/index.m3u8
 #EXTINF:-1 tvg-id="4KidsTV.dz" tvg-logo="https://i.imgur.com/507piHp.png" group-title="Algérie",4Kids TV
 http://tvsen5.aynascope.net/4KidsTV/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://raw.githubusercontent.com/hemzaberkane/AlgeriaPicons/main/al24.png" group-title="Algérie",AL24NEWS قناة الجزائر الدّولية
@@ -24,6 +26,8 @@ http://mkstream.servehttp.com:1940/AmouYazid/ay1/playlist.m3u8
 http://numide.servemp3.com:8089/hls/ay1.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://raw.githubusercontent.com/hemzaberkane/AlgeriaPicons/main/bahia.png" group-title="Algérie",Bahia TV Oran الباهية
 http://149.100.19.147:8000/play/a02i
+#EXTINF:-1 tvg-id="BahiaTV.dz@SD" tvg-logo="https://i.imgur.com/RvfNxIw.png" group-title="Algérie",Bahia TV (1080p)
+http://edge01.cdn.omxx.net/live/ar/dz/xx/bahia/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://raw.githubusercontent.com/hemzaberkane/AlgeriaPicons/main/ENTV2.png" group-title="Algérie",Canal Algérie الثانية
 http://149.100.19.147:8000/play/a04i
 #EXTINF:-1 tvg-id="" tvg-logo="" group-title="Algérie",Canal Algérie
@@ -96,6 +100,8 @@ http://149.100.19.147:8000/play/a04n
 http://149.100.19.147:8000/play/a04o
 #EXTINF:-1 tvg-id="" tvg-logo="" group-title="Algérie",essalam السّلام
 http://149.100.19.147:8000/play/a02m
+#EXTINF:-1 tvg-id="OneTV.dz@SD" tvg-logo="https://i.imgur.com/wluVKm3.png" group-title="Algérie",One TV (Algeria) (1080p)
+http://edge01.cdn.omxx.net/live/ar/dz/xx/one/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://raw.githubusercontent.com/hemzaberkane/AlgeriaPicons/main/ONETV.png" group-title="Algérie",ONE TV
 http://149.100.19.147:8000/play/a02h
 #EXTINF:-1 tvg-id="" tvg-logo="https://raw.githubusercontent.com/hemzaberkane/AlgeriaPicons/main/Samira.png" group-title="Algérie",Samira TV سميرة
