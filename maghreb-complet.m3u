@@ -1,6 +1,6 @@
 #EXTM3U
 # Maghreb V3: tous les liens découverts (NON vérifiés inclus)
-# Dernière génération UTC : 2026-12-14T03:19:29+00:00
+# Dernière génération UTC : 2026-12-15T00:38:20+00:00
 # Algérie / Maroc / Tunisie uniquement. Test HTTP ≠ lecture vidéo garantie.
 #EXTINF:-1 tvg-id="" tvg-logo="https://raw.githubusercontent.com/hemzaberkane/AlgeriaPicons/main/4kids.png" group-title="Algérie",4 KIDS DZ
 http://149.100.19.147:8000/play/a02t
@@ -114,6 +114,8 @@ http://217.182.250.232:8081/echo/EchoroukTV/chunks.m3u8
 http://live-h1.frontlayer.net/fl385281/live/chunks.m3u8
 #EXTINF:-1 tvg-id="TV2.dz@SD" tvg-logo="" group-title="Algérie",TV2
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/canal_algerie/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="TV2.dz@SD" tvg-logo="" group-title="Algérie",TV2 (1080p)
+http://edge01.cdn.omxx.net/live/ar/dz/xx/canal_algerie/index.m3u8
 #EXTINF:-1 tvg-id="TV2.dz@SD" tvg-logo="https://i.imgur.com/VEb631f.png" group-title="Algérie",TV2 (Algeria) (1080p)
 http://185.9.2.18/chid_347/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://raw.githubusercontent.com/hemzaberkane/AlgeriaPicons/main/zahra.png" group-title="Algérie",Zahra TV زهرة
