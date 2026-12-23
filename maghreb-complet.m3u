@@ -1,6 +1,6 @@
 #EXTM3U
 # Maghreb V3: tous les liens découverts (NON vérifiés inclus)
-# Dernière génération UTC : 2026-12-22T22:45:54+00:00
+# Dernière génération UTC : 2026-12-23T04:53:22+00:00
 # Algérie / Maroc / Tunisie uniquement. Test HTTP ≠ lecture vidéo garantie.
 #EXTINF:-1 tvg-id="" tvg-logo="https://raw.githubusercontent.com/hemzaberkane/AlgeriaPicons/main/4kids.png" group-title="Algérie",4 KIDS DZ
 http://149.100.19.147:8000/play/a02t
@@ -30,7 +30,7 @@ http://149.100.19.147:8000/play/a02i
 http://149.100.19.147:8000/play/a04i
 #EXTINF:-1 tvg-id="" tvg-logo="" group-title="Algérie",Canal Algérie
 https://5.196.76.59:8081/canala/index.m3u8
-#EXTINF:-1 tvg-id="CNA.dz@SD" tvg-logo="https://i.imgur.com/Ki3ySUE.png" group-title="Algérie",CNA (360p) [Not 24/7]
+#EXTINF:-1 tvg-id="CNA.dz@SD" tvg-logo="https://i.imgur.com/Ki3ySUE.png" group-title="Algérie",CNA (Algeria) (360p) [Not 24/7]
 https://live.creacast.com/cna/stream/playlist.m3u8
 #EXTINF:-1 tvg-id="CNA.dz@SD" tvg-logo="" group-title="Algérie",CNA (Chaîne Nord Africaine) (360p) [Not 24/7]
 https://live.creacast.com/cna/smil:cna.smil/playlist.m3u8
@@ -42,9 +42,9 @@ http://edge02.cdn.omxx.net/live/ar/dz/xx/echoruk_news/index.m3u8
 https://bledflix-echorouk-news.b-cdn.net/master.m3u8
 #EXTINF:-1 tvg-id="EchoroukTV.dz" tvg-logo="https://raw.githubusercontent.com/hemzaberkane/AlgeriaPicons/main/echorouk.png" group-title="Algérie",Echorouk  الشروق
 http://149.100.19.147:8000/play/a02g
-#EXTINF:-1 tvg-id="EchoroukTV.dz@SD" tvg-logo="https://i.imgur.com/33rf7KV.png" group-title="Algérie",Echorouk TV (1080p)
+#EXTINF:-1 tvg-id="EchoroukTV.dz" tvg-logo="https://i.imgur.com/33rf7KV.png" group-title="Algérie",Echorouk TV (1080p)
 http://edge01.cdn.omxx.net/live/ar/dz/xx/echoruk/index.m3u8
-#EXTINF:-1 tvg-id="EchoroukTV.dz@SD" tvg-logo="" group-title="Algérie",Echorouk TV (1080p)
+#EXTINF:-1 tvg-id="EchoroukTV.dz@SD" tvg-logo="https://i.imgur.com/33rf7KV.png" group-title="Algérie",Echorouk TV (1080p)
 http://edge02.cdn.omxx.net/live/ar/dz/xx/echoruk/index.m3u8
 #EXTINF:-1 tvg-id="EchoroukTV.dz" tvg-logo="https://i.imgur.com/FtrSAqu.png" group-title="Algérie",Echorouk TV (576p) [Not 24/7]
 https://echorouk-live-tv.dzsecurity.net/fullres/EchoroukTV_First/playlist.m3u8
@@ -104,7 +104,7 @@ http://149.100.19.147:8000/play/a04n
 http://149.100.19.147:8000/play/a04o
 #EXTINF:-1 tvg-id="" tvg-logo="" group-title="Algérie",essalam السّلام
 http://149.100.19.147:8000/play/a02m
-#EXTINF:-1 tvg-id="OneTV.dz@SD" tvg-logo="https://i.imgur.com/wluVKm3.png" group-title="Algérie",One TV (1080p)
+#EXTINF:-1 tvg-id="OneTV.dz@SD" tvg-logo="https://i.imgur.com/wluVKm3.png" group-title="Algérie",One TV (Algeria) (1080p)
 http://edge02.cdn.omxx.net/live/ar/dz/xx/one/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://raw.githubusercontent.com/hemzaberkane/AlgeriaPicons/main/ONETV.png" group-title="Algérie",ONE TV
 http://149.100.19.147:8000/play/a02h
@@ -116,15 +116,15 @@ https://raw.githubusercontent.com/ipstreet312/freeiptv/master/ressources/dzflix/
 http://217.182.250.232:8081/echo/EchoroukTV/chunks.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="" group-title="Algérie",Tamaghza Monde Tv
 http://live-h1.frontlayer.net/fl385281/live/chunks.m3u8
-#EXTINF:-1 tvg-id="TV1.dz@SD" tvg-logo="https://i.imgur.com/F0DOrxX.png" group-title="Algérie",TV1 (1080p)
+#EXTINF:-1 tvg-id="TV1.dz@SD" tvg-logo="https://i.imgur.com/F0DOrxX.png" group-title="Algérie",TV1 (Algeria) (720p)
 http://edge02.cdn.omxx.net/live/ar/dz/xx/program_national/index.m3u8
 #EXTINF:-1 tvg-id="TV2.dz@SD" tvg-logo="" group-title="Algérie",TV2
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/canal_algerie/live.livx/playlist.m3u8
-#EXTINF:-1 tvg-id="TV2.dz@SD" tvg-logo="https://i.imgur.com/VEb631f.png" group-title="Algérie",TV2 (1080p)
-http://185.9.2.18/chid_347/index.m3u8
 #EXTINF:-1 tvg-id="TV2.dz@SD" tvg-logo="" group-title="Algérie",TV2 (1080p)
 http://edge02.cdn.omxx.net/live/ar/dz/xx/canal_algerie/index.m3u8
-#EXTINF:-1 tvg-id="TV3.dz@SD" tvg-logo="https://i.imgur.com/EQTGCbm.png" group-title="Algérie",TV3 (1080p)
+#EXTINF:-1 tvg-id="TV2.dz@SD" tvg-logo="https://i.imgur.com/VEb631f.png" group-title="Algérie",TV2 (Algeria) (1080p)
+http://185.9.2.18/chid_347/index.m3u8
+#EXTINF:-1 tvg-id="TV3.dz@SD" tvg-logo="https://i.imgur.com/EQTGCbm.png" group-title="Algérie",TV3 (Algeria) (1080p)
 http://edge02.cdn.omxx.net/live/ar/dz/xx/a3/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://raw.githubusercontent.com/hemzaberkane/AlgeriaPicons/main/zahra.png" group-title="Algérie",Zahra TV زهرة
 http://149.100.19.147:8000/play/a02s
@@ -336,9 +336,9 @@ https://playback.akamaized.net/streams/27130247_8196478_lsi1asag3me5k987an9_1/me
 https://raw.githubusercontent.com/ipstreet312/freeiptv/master/ressources/kuw/telmar.m3u8
 #EXTINF:-1 tvg-id="AlAraby2.ma" tvg-logo="https://www.alaraby.com/themes/custom/arabytv/images/logos/LOgo-ATV-CH2nd.svg" group-title="Maroc",العربي 2
 https://alaraby.cdn.octivid.com/alaraby2n/smil:alaraby2n.stream.smil/chunklist.m3u8
-#EXTINF:-1 tvg-id="AttessiaTV.tn@SD" tvg-logo="https://i.imgur.com/kmfRNVy.png" group-title="Tunisie",Attessia TV (576p)
+#EXTINF:-1 tvg-id="AttessiaTV.tn" tvg-logo="https://i.imgur.com/kmfRNVy.png" group-title="Tunisie",Attessia TV (576p)
 http://edge01.cdn.omxx.net/live/ar/tn/xx/attessia/index.m3u8
-#EXTINF:-1 tvg-id="AttessiaTV.tn@SD" tvg-logo="" group-title="Tunisie",Attessia TV (576p)
+#EXTINF:-1 tvg-id="AttessiaTV.tn@SD" tvg-logo="https://i.imgur.com/kmfRNVy.png" group-title="Tunisie",Attessia TV (576p)
 http://edge02.cdn.omxx.net/live/ar/tn/xx/attessia/index.m3u8
 #EXTINF:-1 tvg-id="ElWatania1.tn@SD" tvg-logo="https://i.imgur.com/gNr2V14.png" group-title="Tunisie",El Watania 1 (1080i)
 https://sw1.tanitweb.net/TunisiaTV/_definst_/watania1/chunklist.m3u8
@@ -348,17 +348,17 @@ https://sw1.tanitweb.net/TunisiaTV/_definst_/watania2/chunklist.m3u8
 https://sw1.tanitweb.net/TunisiaTV/_definst_/watania1/playlist.m3u8?DVR
 #EXTINF:-1 tvg-id="ElWatania2.tn@SD" tvg-logo="https://i.imgur.com/kgkrD3V.png" group-title="Tunisie",El Watania 2 (1080p)
 https://sw1.tanitweb.net/TunisiaTV/_definst_/watania2/playlist.m3u8?DVR
-#EXTINF:-1 tvg-id="ElhiwarEttounsiTV.tn@SD" tvg-logo="https://i.imgur.com/qYG1qLO.png" group-title="Tunisie",Elhiwar Ettounsi TV (720p)
+#EXTINF:-1 tvg-id="ElhiwarEttounsiTV.tn" tvg-logo="https://i.imgur.com/qYG1qLO.png" group-title="Tunisie",Elhiwar Ettounsi TV (720p)
 http://edge01.cdn.omxx.net/live/ar/tn/xx/elhiwar_ettounsi/index.m3u8
-#EXTINF:-1 tvg-id="ElhiwarEttounsiTV.tn@SD" tvg-logo="" group-title="Tunisie",Elhiwar Ettounsi TV (720p)
+#EXTINF:-1 tvg-id="ElhiwarEttounsiTV.tn@SD" tvg-logo="https://i.imgur.com/qYG1qLO.png" group-title="Tunisie",Elhiwar Ettounsi TV (720p)
 http://edge02.cdn.omxx.net/live/ar/tn/xx/elhiwar_ettounsi/index.m3u8
 #EXTINF:-1 tvg-id="ElyssaTV.tn@HD" tvg-logo="" group-title="Tunisie",Elyssa TV (1080p)
 https://tv.elyssatv.com/live/master.m3u8
 #EXTINF:-1 tvg-id="EssaidaTV.tn" tvg-logo="https://www.essaidafm.com/images/radio/logo_ar.png" group-title="Tunisie",Essaida TV
 https://essaidatv.dextream.com/hls/stream/index.m3u8
-#EXTINF:-1 tvg-id="HannibalTV.tn@SD" tvg-logo="https://i.imgur.com/sIMmkBo.png" group-title="Tunisie",Hannibal TV (720p)
+#EXTINF:-1 tvg-id="HannibalTV.tn" tvg-logo="https://i.imgur.com/sIMmkBo.png" group-title="Tunisie",Hannibal TV (720p)
 http://edge01.cdn.omxx.net/live/ar/tn/xx/hannibal/index.m3u8
-#EXTINF:-1 tvg-id="HannibalTV.tn@SD" tvg-logo="" group-title="Tunisie",Hannibal TV (720p)
+#EXTINF:-1 tvg-id="HannibalTV.tn@SD" tvg-logo="https://i.imgur.com/sIMmkBo.png" group-title="Tunisie",Hannibal TV (720p)
 http://edge02.cdn.omxx.net/live/ar/tn/xx/hannibal/index.m3u8
 #EXTINF:-1 tvg-id="IFMTV.tn" tvg-logo="https://i.imgur.com/9oEaZ9Y.png" group-title="Tunisie",IFM TV (720p) [Not 24/7]
 https://ythls.armelin.one/channel/UCvPW0VhnTcxYjWIxCvMlw2Q.m3u8
@@ -376,15 +376,15 @@ https://webcam.mosaiquefm.net:1936/mosatv/studio/playlist.m3u8
 https://shls-live-ak.akamaized.net/out/v1/119ae95bbc91462093918a7c6ba11415/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://saheltv.tn/wp-content/uploads/2018/03/saheltv_logo.png" group-title="Tunisie",صوت الساحل التونسي
 http://142.44.214.231:1935/saheltv/myStream/playlist.m3u8
-#EXTINF:-1 tvg-id="TelvzaTV.tn@SD" tvg-logo="https://i.imgur.com/3VTZ1QC.png" group-title="Tunisie",Telvza TV (720p)
+#EXTINF:-1 tvg-id="TelvzaTV.tn" tvg-logo="https://i.imgur.com/3VTZ1QC.png" group-title="Tunisie",Telvza TV (720p)
 http://edge01.cdn.omxx.net/live/ar/tn/xx/telvza/index.m3u8
-#EXTINF:-1 tvg-id="TelvzaTV.tn@SD" tvg-logo="" group-title="Tunisie",Telvza TV (720p)
+#EXTINF:-1 tvg-id="TelvzaTV.tn@SD" tvg-logo="https://i.imgur.com/3VTZ1QC.png" group-title="Tunisie",Telvza TV (720p)
 http://edge02.cdn.omxx.net/live/ar/tn/xx/telvza/index.m3u8
 #EXTINF:-1 tvg-id="TunisieImmobilierTV.tn" tvg-logo="https://i.imgur.com/4ktp7A1.png" group-title="Tunisie",Tunisie Immobilier TV (720p) [Not 24/7]
 https://5ac31d8a4c9af.streamlock.net/tunimmob/myStream/playlist.m3u8
-#EXTINF:-1 tvg-id="TunisnaTV.tn@SD" tvg-logo="https://i.imgur.com/EePmh2R.png" group-title="Tunisie",Tunisna TV (576p)
+#EXTINF:-1 tvg-id="TunisnaTV.tn" tvg-logo="https://i.imgur.com/EePmh2R.png" group-title="Tunisie",Tunisna TV (576p)
 http://edge01.cdn.omxx.net/live/ar/tn/xx/tunisna/index.m3u8
-#EXTINF:-1 tvg-id="TunisnaTV.tn@SD" tvg-logo="" group-title="Tunisie",Tunisna TV (576p)
+#EXTINF:-1 tvg-id="TunisnaTV.tn@SD" tvg-logo="https://i.imgur.com/EePmh2R.png" group-title="Tunisie",Tunisna TV (576p)
 http://edge02.cdn.omxx.net/live/ar/tn/xx/tunisna/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="" group-title="Tunisie",Wataniya 1
 http://live.watania1.tn/hls/watania1/playlist.m3u8
